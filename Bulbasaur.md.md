@@ -11,3 +11,4 @@ BulbasaurEvosAttacks:
 	db 19, RAZOR_LEAF
 	db 22, SWEET_SCENT
 	db 25, SLUDGE
+        ![Bulbasaur](https://archives.bulbagarden.net/media/upload/thumb/2/21/001Bulbasaur.png/600px-001Bulbasaur.png)
