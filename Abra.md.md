@@ -4,7 +4,7 @@
 
 ## Game Data
 ### Locations
-* [Cleopatra Island](Cleopatra_Island.md)
+* [Cleopatra Island](johto_grass.asm)
 * Route 64
 
 ### Base Stats  
