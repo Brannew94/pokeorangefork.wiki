@@ -3,7 +3,7 @@ Valencia Island is located in the southwest of the Orange Archipelago. It's a sm
 <table>
 <tr>
 <td>
-![](https://github.com/Brannew94/pokeorangefork/blob/678cf48c652a7b2d9a3eddf65b8631a9a771a0f6/Flight%20Map.PNG)
+![]
 </td>
 </tr>
 </table>
